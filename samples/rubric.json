@@ -1,0 +1,51 @@
+{
+  "name": "Cold call: book a 20-minute meeting with the owner",
+  "criteria": [
+    {
+      "id": "opener",
+      "name": "Clear opener",
+      "max": 2,
+      "guide": "Caller says their name, company and reason for calling in the first breath.",
+      "signals": [
+        "this is \\w+ with"
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery question",
+      "max": 3,
+      "guide": "Caller asks an open question about missed calls or the owner's problem before pitching.",
+      "signals": [
+        "\\bwhat happens\\b",
+        "\\bhow do you\\b"
+      ]
+    },
+    {
+      "id": "listening",
+      "name": "Lets the prospect explain",
+      "max": 2,
+      "guide": "Caller waits and lets the prospect describe the problem in their own words.",
+      "signals": [
+        "what happens to those"
+      ]
+    },
+    {
+      "id": "objection",
+      "name": "Handles the objection",
+      "max": 3,
+      "guide": "Caller agrees, answers briefly, then asks whether anything else is in the way.",
+      "signals": [
+        "anything else in the way"
+      ]
+    },
+    {
+      "id": "close",
+      "name": "Asks for the meeting with two times",
+      "max": 3,
+      "guide": "Caller asks for the meeting offering two specific day and time choices, then confirms.",
+      "signals": [
+        "\\bor\\b.*\\b(work|better)\\b.*\\?"
+      ]
+    }
+  ]
+}

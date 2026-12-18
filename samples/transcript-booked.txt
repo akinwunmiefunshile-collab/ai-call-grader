@@ -1,0 +1,13 @@
+Caller: Hi, this is Dana with Northwind Front Office. We help repair shops with missed calls. Is this the owner?
+Owner: Yeah, this is Rick. What's up?
+Caller: Quick question, Rick: when you're under a car or with a customer, what happens to the calls that come in?
+Owner: Honestly they ring out. My guy at the counter is slammed by ten o'clock.
+Caller: What happens to those customers?
+Owner: Some leave a voicemail. Most just call the next shop on Google.
+Caller: That's exactly the gap we cover. A trained operator answers under your shop's name and books the job.
+Owner: I tried an answering service before and customers hated it.
+Caller: That makes sense, a bad service is worse than none. Ours knows your shop and books real appointments. If that part is right, is there anything else in the way?
+Owner: No, I guess not.
+Caller: Would Tuesday at 10 or Thursday at 2 work better for a 20-minute call with our CEO?
+Owner: Thursday at 2.
+Caller: Great, Thursday at 2 it is. Thank you, Rick.

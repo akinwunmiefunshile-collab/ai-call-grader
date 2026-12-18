@@ -1,0 +1,7 @@
+Caller: Hello, is the owner there?
+Front desk: He's busy. Who's calling?
+Caller: I'm calling about a service for your shop, it saves you a lot of money, it's really great.
+Front desk: Can you just send an email?
+Caller: Sure, what's the email?
+Front desk: info at the shop dot com.
+Caller: OK, I'll send something over. Bye.
